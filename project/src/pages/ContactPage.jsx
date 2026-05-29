@@ -27,7 +27,7 @@ const ContactPage = () => {
 
   if (loading) {
     return (
-      <div className="min-h-screen flex items-center justify-center">
+      <div className="flex flex-1 items-center justify-center">
         <LoadingSpinner size="lg" />
       </div>
     );
@@ -35,14 +35,14 @@ const ContactPage = () => {
 
   if (error || !contact) {
     return (
-      <div className="min-h-screen flex items-center justify-center text-red-600">
+      <div className="flex flex-1 items-center justify-center text-red-600">
         <p>{error || 'Contact information not found'}</p>
       </div>
     );
   }
 
   return (
-    <div className="min-h-screen bg-white py-16">
+    <div className="flex-1 bg-white py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h1 className="font-heading font-bold text-4xl sm:text-5xl text-neutral-900 mb-4">
@@ -53,9 +53,9 @@ const ContactPage = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+        <div className="mb-12 grid grid-cols-1 items-stretch gap-6 md:grid-cols-2 lg:grid-cols-4">
           {/* Email */}
-          <div className="card p-6 text-center shadow-sm rounded-xl">
+          <div className="flex h-full flex-col items-center rounded-lg border border-neutral-200 bg-white p-6 text-center shadow-card">
             <div className="flex justify-center mb-4">
               <Mail className="h-8 w-8 text-blue-600" />
             </div>
@@ -69,7 +69,7 @@ const ContactPage = () => {
           </div>
 
           {/* Phone */}
-          <div className="card p-6 text-center shadow-sm rounded-xl">
+          <div className="flex h-full flex-col items-center rounded-lg border border-neutral-200 bg-white p-6 text-center shadow-card">
             <div className="flex justify-center mb-4">
               <Phone className="h-8 w-8 text-green-600" />
             </div>
@@ -83,7 +83,7 @@ const ContactPage = () => {
           </div>
 
           {/* Address */}
-          <div className="card p-6 text-center shadow-sm rounded-xl">
+          <div className="flex h-full flex-col items-center rounded-lg border border-neutral-200 bg-white p-6 text-center shadow-card">
             <div className="flex justify-center mb-4">
               <MapPin className="h-8 w-8 text-purple-600" />
             </div>
@@ -92,7 +92,7 @@ const ContactPage = () => {
           </div>
 
           {/* WhatsApp */}
-          <div className="card p-6 text-center shadow-sm rounded-xl">
+          <div className="flex h-full flex-col items-center rounded-lg border border-neutral-200 bg-white p-6 text-center shadow-card">
             <div className="flex justify-center mb-4">
               <MessageCircle className="h-8 w-8 text-teal-600" />
             </div>

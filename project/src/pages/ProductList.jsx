@@ -57,7 +57,7 @@ const ProductList = () => {
 
   if (loading) {
     return (
-      <div className="min-h-screen flex items-center justify-center">
+      <div className="flex flex-1 items-center justify-center">
         <div className="text-center">
           <LoadingSpinner size="xl" className="mb-4" />
           <p className="font-body text-neutral-600">Loading products...</p>
@@ -67,7 +67,7 @@ const ProductList = () => {
   }
 
   return (
-    <div className="min-h-screen bg-neutral-50 py-8">
+    <div className="flex-1 bg-neutral-50 py-8">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="mb-8">
@@ -80,17 +80,17 @@ const ProductList = () => {
         </div>
 
         {/* Filters */}
-        <div className="bg-white rounded-xl shadow-card p-6 mb-8">
-          <div className="flex flex-col lg:flex-row gap-4 items-start lg:items-center justify-between">
+        <div className="mb-8 rounded-lg bg-white p-6 shadow-card">
+          <div className="flex flex-col items-stretch gap-4 lg:flex-row lg:items-center lg:justify-between">
             {/* Search */}
-            <div className="relative flex-1 max-w-md">
+            <div className="relative w-full lg:max-w-md">
               <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-neutral-400 h-5 w-5" />
               <input
                 type="text"
                 placeholder="Search products..."
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
-                className="w-full pl-10 pr-4 py-2 border border-neutral-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent font-body"
+                className="w-full rounded-lg border border-neutral-300 py-2 pl-10 pr-4 font-body focus:border-transparent focus:ring-2 focus:ring-primary"
               />
             </div>
 
@@ -137,7 +137,7 @@ const ProductList = () => {
             </div>
           </div>
         ) : (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 items-stretch gap-6 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {filteredProducts.map((product) => (
               <ProductCard key={product.id} product={product} />
             ))}

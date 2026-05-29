@@ -39,22 +39,19 @@ const Footer = () => {
   }, []);
 
   return (
-    <footer className="bg-secondary text-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+    <footer className="border-t border-white/10 bg-secondary text-white">
+      <div className="w-full px-4 py-12 sm:px-6 lg:px-8">
+        <div className="grid max-w-4xl grid-cols-1 gap-8 md:grid-cols-[minmax(0,1fr)_220px] md:gap-12 lg:gap-16">
           {/* Brand */}
-          <div className="md:col-span-2">
-            <div className="flex items-center gap-3 mb-4">
+          <div>
+            <div className="mb-5 flex items-center">
               <img
-                src="/brand/bullfier-logo.jpeg"
-                alt="Bullfier"
-                className="h-14 w-auto shrink-0 object-contain sm:h-16"
+                src="/brand/wild-sports-nutrition-logo.png"
+                alt="Wild Sports Nutrition"
+                className="h-auto w-[160px] max-w-full shrink-0 rounded-sm object-contain invert sm:w-[190px] lg:w-[220px]"
               />
-              <span className="font-heading text-xl font-bold uppercase leading-tight text-white sm:text-2xl">
-                BULLFIRE
-              </span>
             </div>
-            <p className="font-body text-neutral-300 mb-4 max-w-md">
+            <p className="mb-4 max-w-md font-body text-neutral-300">
               {aboutText}
             </p>
             <div className="flex space-x-4">
@@ -71,8 +68,8 @@ const Footer = () => {
           </div>
 
           {/* Quick Links */}
-          <div>
-            <h3 className="font-heading font-semibold text-lg mb-4">Quick Links</h3>
+          <div className="md:pt-1">
+            <h3 className="mb-4 font-heading text-lg font-semibold">Quick Links</h3>
             <ul className="space-y-2">
               <li>
                 <Link to="/" className="font-body text-neutral-300 hover:text-white transition-colors">
@@ -125,21 +122,21 @@ const Footer = () => {
           </div> */}
         </div>
 
-        <hr className="border-primary/30 my-8" />
+        <hr className="my-8 border-white/10" />
 
-        <div className="flex flex-col md:flex-row justify-between items-center">
-          <p className="font-body text-neutral-300 text-sm">
+        <div className="flex max-w-4xl flex-col items-start gap-4 md:flex-row md:flex-wrap md:items-center">
+          <p className="font-body text-sm text-neutral-300">
             © 2024 {APP_CONFIG.BRAND_NAME}. All rights reserved.
           </p>
-          <div className="flex space-x-6 mt-4 md:mt-0">
-            <a href="#" className="font-body text-neutral-300 hover:text-white text-sm transition-colors">
+          <div className="flex space-x-6 md:ml-4">
+            <a href="#" className="font-body text-sm text-neutral-300 transition-colors hover:text-white">
               Privacy Policy
             </a>
-            <a href="#" className="font-body text-neutral-300 hover:text-white text-sm transition-colors">
+            <a href="#" className="font-body text-sm text-neutral-300 transition-colors hover:text-white">
               Terms of Service
             </a>
           </div>
- <p className="mt-4 text-center font-body text-neutral-400 text-xs">
+ <p className="font-body text-xs text-neutral-400 md:basis-full">
   Designed and developed by Udaan Digital
 </p>
         </div>

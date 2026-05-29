@@ -27,7 +27,7 @@ const About = () => {
 
   if (loading) {
     return (
-      <div className="min-h-screen flex items-center justify-center">
+      <div className="flex flex-1 items-center justify-center">
         <LoadingSpinner size="lg" />
       </div>
     );
@@ -35,14 +35,14 @@ const About = () => {
 
   if (error || !about) {
     return (
-      <div className="min-h-screen flex items-center justify-center text-red-600">
+      <div className="flex flex-1 items-center justify-center text-red-600">
         <p>{error || 'About content not found'}</p>
       </div>
     );
   }
 
   return (
-    <div className="min-h-screen bg-white py-16">
+    <div className="flex-1 bg-white py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h1 className="font-heading font-bold text-4xl sm:text-5xl text-neutral-900 mb-4">
@@ -53,13 +53,13 @@ const About = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
           <div
-            className="prose prose-lg text-neutral-700 leading-relaxed"
+            className="prose prose-lg max-w-none text-neutral-700 leading-relaxed"
             dangerouslySetInnerHTML={{ __html: about.content }}
           />
 
-          <div className="flex justify-center">
+          <div className="flex justify-center lg:justify-end">
             {/* <img
               src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&dpr=1"
               alt="About us"
@@ -68,8 +68,7 @@ const About = () => {
             <img
               src="https://images.pexels.com/photos/16216617/pexels-photo-16216617.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&dpr=1"
               alt="About us"
-              className="rounded-xl shadow-card"
-              style={{ width: "600px", height: "400px", objectFit: "cover" }}
+              className="aspect-[3/2] w-full max-w-xl rounded-lg object-cover shadow-card"
             />
             
           </div>

@@ -29,9 +29,9 @@ const Hero = () => {
   ];
 
   return (
-    <section className="py-16 bg-white">
+    <section className="bg-white py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <h2 className="text-3xl sm:text-4xl font-bold mb-12">
+        <h2 className="mb-12 font-heading text-3xl font-bold uppercase text-neutral-900 sm:text-4xl">
           Why Choose Us
         </h2>
 
@@ -39,15 +39,15 @@ const Hero = () => {
           {features.map((feature, index) => (
             <div
               key={index}
-              className="p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow border-t-4 border-primary"
+              className="rounded-lg border border-neutral-200 border-t-4 border-t-secondary bg-white p-6 shadow-card transition-shadow hover:shadow-card-hover"
             >
-              <h3 className="text-xl font-bold text-primary mb-2">
+              <h3 className="mb-2 font-heading text-xl font-bold uppercase text-neutral-900">
                 {feature.title}
               </h3>
-              <h4 className="text-lg font-semibold mb-3 text-gray-800">
+              <h4 className="mb-3 text-lg font-semibold text-neutral-800">
                 {feature.subtitle}
               </h4>
-              <p className="text-gray-600 text-sm">{feature.description}</p>
+              <p className="text-sm text-neutral-600">{feature.description}</p>
             </div>
           ))}
         </div>

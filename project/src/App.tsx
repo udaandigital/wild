@@ -20,7 +20,7 @@ function App() {
 
   return (
     <Router>
-      <div className="min-h-screen flex flex-col">
+      <div className="flex min-h-[100dvh] flex-col">
         {/* Toast Container */}
         <ToastContainer toasts={toasts} onRemoveToast={removeToast} />
         
@@ -42,7 +42,7 @@ function App() {
             element={
               <>
                 <Header />
-                <main className="flex-1">
+                <main className="flex flex-1 flex-col">
                   <Routes>
                     <Route path="/" element={<Home />} />
                     <Route path="/about" element={<AboutPage />} />

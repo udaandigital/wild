@@ -48,7 +48,7 @@ const ProductDetail = () => {
 
   if (loading) {
     return (
-      <div className="min-h-screen flex items-center justify-center">
+      <div className="flex flex-1 items-center justify-center">
         <div className="text-center">
           <LoadingSpinner size="xl" className="mb-4" />
           <p className="font-body text-neutral-600">Loading product...</p>
@@ -59,7 +59,7 @@ const ProductDetail = () => {
 
   if (error || !product) {
     return (
-      <div className="min-h-screen flex items-center justify-center">
+      <div className="flex flex-1 items-center justify-center">
         <div className="text-center">
           <h2 className="font-heading font-bold text-2xl text-neutral-900 mb-4">
             Product Not Found
@@ -98,7 +98,7 @@ const ProductDetail = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-neutral-50 py-8">
+    <div className="flex-1 bg-neutral-50 py-8">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Breadcrumb */}
         <div className="mb-8">

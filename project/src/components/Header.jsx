@@ -19,31 +19,28 @@ const Header = () => {
   };
 
   return (
-    <header className="bg-secondary shadow-lg sticky top-0 z-40">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center py-4">
+    <header className="sticky top-0 z-40 border-b border-white/10 bg-secondary shadow-lg">
+      <div className="w-full px-4 sm:px-6 lg:px-8">
+        <div className="flex h-[72px] items-center justify-between gap-6 md:h-20">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-3 min-w-0">
+          <Link to="/" className="flex shrink-0 items-center">
             <img
-              src="/brand/bullfier-logo.jpeg"
-              alt="Bullfier"
-              className="h-10 w-auto shrink-0 object-contain sm:h-12"
+              src="/brand/wild-sports-nutrition-logo.png"
+              alt="Wild Sports Nutrition"
+              className="h-auto w-[160px] max-w-full shrink-0 rounded-sm object-contain invert sm:w-[190px] lg:w-[220px]"
             />
-            <span className="font-heading text-lg font-bold uppercase leading-tight text-primary sm:text-2xl">
-              BULLFIRE
-            </span>
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex space-x-8">
+          <nav className="ml-auto hidden items-center justify-end gap-8 md:flex">
             {navigation.map((item) => (
               <Link
                 key={item.name}
                 to={item.href}
                 className={`font-body font-medium transition-colors duration-200 ${
                   isActive(item.href)
-                    ? 'text-primary border-b-2 border-primary pb-1'
-                    : 'text-neutral-200 hover:text-primary'
+                    ? 'border-b-2 border-accent pb-1 text-white'
+                    : 'text-neutral-300 hover:text-white'
                 }`}
               >
                 {item.name}
@@ -65,7 +62,7 @@ const Header = () => {
           {/* Mobile menu button */}
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="md:hidden p-2 rounded-md text-neutral-200 hover:text-primary hover:bg-white/10 transition-colors"
+            className="md:hidden rounded-md p-2 text-neutral-200 transition-colors hover:bg-white/10 hover:text-white"
           >
             {isMobileMenuOpen ? (
               <X className="h-6 w-6" />
@@ -78,7 +75,7 @@ const Header = () => {
 
       {/* Mobile Navigation */}
       {isMobileMenuOpen && (
-        <div className="md:hidden bg-secondary border-t border-primary/30">
+        <div className="md:hidden border-t border-white/10 bg-secondary">
           <div className="px-4 py-3 space-y-3">
              {navigation.map((item) => (
               <Link
@@ -87,8 +84,8 @@ const Header = () => {
                 onClick={() => setIsMobileMenuOpen(false)}
                 className={`block font-body font-medium py-2 transition-colors ${
                   isActive(item.href)
-                    ? 'text-primary font-semibold'
-                    : 'text-neutral-200 hover:text-primary'
+                    ? 'font-semibold text-white'
+                    : 'text-neutral-300 hover:text-white'
                 }`}
               >
                 {item.name}

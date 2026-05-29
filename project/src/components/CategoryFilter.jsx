@@ -2,10 +2,10 @@ import React from 'react';
 
 const CategoryFilter = ({ categories, selectedCategory, onCategoryChange, className = '' }) => {
   return (
-    <div className={`flex flex-wrap gap-2 ${className}`}>
+    <div className={`flex w-full flex-wrap gap-2 lg:w-auto lg:justify-end ${className}`}>
       <button
         onClick={() => onCategoryChange('')}
-        className={`px-4 py-2 rounded-full font-body font-medium transition-colors ${
+        className={`rounded-sm px-4 py-2 font-body font-medium transition-colors ${
           selectedCategory === ''
             ? 'bg-primary text-white'
             : 'bg-neutral-100 text-neutral-600 hover:bg-neutral-200'
@@ -17,7 +17,7 @@ const CategoryFilter = ({ categories, selectedCategory, onCategoryChange, classN
         <button
           key={category}
           onClick={() => onCategoryChange(category)}
-          className={`px-4 py-2 rounded-full font-body font-medium transition-colors ${
+          className={`rounded-sm px-4 py-2 font-body font-medium transition-colors ${
             selectedCategory === category
               ? 'bg-primary text-white'
               : 'bg-neutral-100 text-neutral-600 hover:bg-neutral-200'

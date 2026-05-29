@@ -28,17 +28,17 @@ const Home = () => {
   }, []);
 
   return (
-    <div className="min-h-screen">
+    <div>
       {/* ✅ Slider Section (replaces Hero) */}
       <Slider />
        {/* ✅ Hero Section */}
       <Hero />
 
       {/* Featured Products Section */}
-      <section className="py-16 bg-neutral-50">
+      <section className="bg-neutral-50 py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="font-heading font-bold text-3xl sm:text-4xl text-neutral-900 mb-4">
+            <h2 className="mb-4 font-heading text-3xl font-bold uppercase text-neutral-900 sm:text-4xl">
               Featured Products
             </h2>
             <p className="font-body text-lg text-neutral-600 max-w-2xl mx-auto">
@@ -61,7 +61,7 @@ const Home = () => {
           <div className="text-center mt-12">
             <Link
               to="/products"
-              className="inline-flex items-center px-8 py-3 bg-primary text-white font-body font-semibold rounded-lg hover:bg-primary/90 transition-colors"
+              className="inline-flex items-center rounded-sm bg-secondary px-8 py-3 font-body font-semibold text-white transition-colors hover:bg-neutral-800"
             >
               View All Products
             </Link>
@@ -70,18 +70,22 @@ const Home = () => {
       </section>
 
       {/* About Section */}
-      <section className="py-16 bg-white">
-        <div className="text-center mt-12">
-          <h2 className="text-3xl font-bold mb-4">Why Choose {APP_CONFIG.BRAND_NAME}?</h2>
-          <p className="text-lg text-neutral-600 mb-6">
-            Learn more about our mission, vision, and what drives {APP_CONFIG.BRAND_NAME}.
-          </p>
-          <Link
-            to="/about"
-            className="inline-flex items-center px-6 py-3 bg-primary text-white rounded-lg hover:bg-primary/90"
-          >
-            Learn More About Us
-          </Link>
+      <section className="bg-white py-16">
+        <div className="mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-2xl">
+            <h2 className="mb-4 font-heading text-3xl font-bold uppercase text-neutral-900 sm:text-4xl">
+              Why Choose {APP_CONFIG.BRAND_NAME}?
+            </h2>
+            <p className="mb-6 text-lg text-neutral-600">
+              Learn more about our mission, vision, and what drives {APP_CONFIG.BRAND_NAME}.
+            </p>
+            <Link
+              to="/about"
+              className="inline-flex items-center rounded-sm bg-secondary px-6 py-3 text-white transition-colors hover:bg-neutral-800"
+            >
+              Learn More About Us
+            </Link>
+          </div>
         </div>
       </section>
     </div>
